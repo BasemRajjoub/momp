@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs><linearGradient id="g" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#bfdbfe"/><stop offset="1" stop-color="#2563eb"/></linearGradient></defs>
+<rect width="512" height="512" rx="112" fill="#0b1020"/>
+<path transform="translate(58.0 58.0) scale(1.000)" d="M10.00 190.00Q0 190 0.00 180.00L0.00 10.00Q0 0 10.00 0.00L40.00 0.00Q50 0 55.30 8.48L89.70 63.52Q95 72 100.30 63.52L134.70 8.48Q140 0 150.00 0.00L180.00 0.00Q190 0 190.00 10.00L190.00 180.00Q190 190 180.00 190.00L152.00 190.00Q142 190 142.00 180.00L142.00 97.00Q142 87 136.69 95.47L100.31 153.53Q95 162 89.69 153.53L53.31 95.47Q48 87 48.00 97.00L48.00 180.00Q48 190 38.00 190.00Z" fill="url(#g)" fill-rule="evenodd"/>
+<path transform="translate(264.0 58.0) scale(1.000)" d="M0 95A95 95 0 1 0 190 95A95 95 0 1 0 0 95ZM48 95A47 47 0 1 1 142 95A47 47 0 1 1 48 95Z" fill="url(#g)" fill-rule="evenodd"/>
+<path transform="translate(58.0 264.0) scale(1.000)" d="M10.00 190.00Q0 190 0.00 180.00L0.00 10.00Q0 0 10.00 0.00L40.00 0.00Q50 0 55.30 8.48L89.70 63.52Q95 72 100.30 63.52L134.70 8.48Q140 0 150.00 0.00L180.00 0.00Q190 0 190.00 10.00L190.00 180.00Q190 190 180.00 190.00L152.00 190.00Q142 190 142.00 180.00L142.00 97.00Q142 87 136.69 95.47L100.31 153.53Q95 162 89.69 153.53L53.31 95.47Q48 87 48.00 97.00L48.00 180.00Q48 190 38.00 190.00Z" fill="url(#g)" fill-rule="evenodd"/>
+<path transform="translate(264.0 264.0) scale(1.000)" d="M10 0H115A75 75 0 0 1 115 150H58Q48 150 48 160V180Q48 190 38 190H10Q0 190 0 180V10Q0 0 10 0ZM58 48H115A27 27 0 0 1 115 102H58Q48 102 48 92V58Q48 48 58 48Z" fill="url(#g)" fill-rule="evenodd"/>
+</svg>
