@@ -8,7 +8,7 @@ This is a short summary. The binding text is the [Terms of Service and Licence](
 |---|---|
 | Personal, non-commercial use | **Free**, with every feature |
 | Passing on the unchanged download for personal use | Allowed |
-| Companies, freelancers, work for pay | Free **for evaluation only** during the alpha. Regular use will need a commercial licence, offered later |
+| Companies, freelancers, work for pay | Free **for a brief evaluation**. Regular use needs a paid [commercial licence](https://momp.basemrajjoub.com/commercial/), one-time per seat |
 | Reselling, renting out, sublicensing, offering it as a service | Not allowed without written consent |
 | Reverse engineering | Not allowed, except where the law permits it |
 

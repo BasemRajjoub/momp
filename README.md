@@ -48,7 +48,7 @@ Get the file from the [latest release](https://github.com/BasemRajjoub/momp/rele
 
 ## Licence
 
-**Free for personal use**, with every feature. Companies and freelancers may try the alpha for free; regular commercial use will need a licence, which comes later.
+**Free for personal use**, with every feature. Companies and freelancers may try it for free; regular commercial use needs a [commercial licence](https://momp.basemrajjoub.com/commercial/) (one-time payment per seat).
 
 MOMP is not open source. This repository holds the downloads and the bug reports. See [LICENSE.md](LICENSE.md) and the [full terms](https://momp.basemrajjoub.com/terms/).
 
